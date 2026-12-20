@@ -21,6 +21,10 @@
   ],
   "rewrites": [
     {
+      "source": "/work",
+      "destination": "/projects/index.html"
+    },
+    {
       "source": "/projects/case-study",
       "destination": "/projects/case-study.html"
     },

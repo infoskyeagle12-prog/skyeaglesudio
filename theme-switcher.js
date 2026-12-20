@@ -1,7 +1,7 @@
 // Central theme customization script for SkyEagle Studio
 // Immediately evaluate theme preferences to avoid Flash of Unstyled Content (FOUC)
 (function() {
-    const savedMode = localStorage.getItem('theme-mode') || 'night';
+    const savedMode = localStorage.getItem('theme-mode') || 'dark';
     const savedColor = localStorage.getItem('theme-color') || 'blue';
     document.documentElement.className = `theme-mode-${savedMode} theme-color-${savedColor}`;
 })();

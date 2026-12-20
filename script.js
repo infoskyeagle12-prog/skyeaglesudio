@@ -20,6 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const linkPath = link.getAttribute('href');
         if (linkPath === '/' && (currentPath === '/' || currentPath.endsWith('index.html') || currentPath === '')) {
             link.classList.add('active');
+        } else if (linkPath === '/work' && (currentPath === '/work' || currentPath.startsWith('/projects'))) {
+            link.classList.add('active');
         } else if (linkPath !== '/' && currentPath.includes(linkPath)) {
             link.classList.add('active');
         }

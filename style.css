@@ -2628,10 +2628,10 @@ html.theme-mode-light textarea:focus {
     box-shadow: 0 0 8px rgba(var(--primary-rgb), 0.15) !important;
 }
 
-/* Charcoal Background Mode Overrides */
+/* Charcoal Background Mode Overrides (Default Cosmic Dark) */
 html.theme-mode-dark body {
-    background: #121214 !important;
-    color: #eeeeee !important;
+    background: #060916 !important;
+    color: #f4f7ff !important;
 }
 html.theme-mode-dark nav,
 html.theme-mode-dark footer,
@@ -2644,15 +2644,15 @@ html.theme-mode-dark .portfolio-item,
 html.theme-mode-dark .skill-card,
 html.theme-mode-dark .process-card,
 html.theme-mode-dark .faq-card {
-    background: #1a1a1e !important;
-    border-color: #2a2a30 !important;
-    color: #eeeeee !important;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+    background: rgba(14, 18, 36, 0.72) !important;
+    border-color: rgba(0, 240, 255, 0.2) !important;
+    color: #f4f7ff !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
 }
 
-/* Pure Black Background Mode Overrides */
+/* Deep Cosmic Night Mode Overrides */
 html.theme-mode-night body {
-    background: #000000 !important;
+    background: #03050e !important;
     color: #ffffff !important;
 }
 html.theme-mode-night nav,
@@ -2666,8 +2666,8 @@ html.theme-mode-night .portfolio-item,
 html.theme-mode-night .skill-card,
 html.theme-mode-night .process-card,
 html.theme-mode-night .faq-card {
-    background: rgba(10, 10, 10, 0.4) !important;
-    border-color: #1a1a1a !important;
+    background: rgba(8, 12, 26, 0.65) !important;
+    border-color: rgba(0, 240, 255, 0.16) !important;
     color: #ffffff !important;
 }
 
@@ -2731,20 +2731,27 @@ html.theme-mode-light .tilt-3d:hover {
     gap: 10px;
     text-decoration: none;
 }
-.header-logo {
-    height: 48px;
-    max-height: 48px;
+.header-logo,
+nav .logo img {
+    height: 44px;
+    max-height: 44px;
     width: auto;
+    max-width: 140px;
     object-fit: contain;
+    display: block;
+    flex-shrink: 0;
     transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
-.header-logo:hover {
+.header-logo:hover,
+nav .logo img:hover {
     transform: scale(1.08) rotate(-2deg);
 }
-.footer-logo {
+.footer-logo,
+footer > img {
     height: 64px;
     max-height: 64px;
     width: auto;
+    max-width: 200px;
     object-fit: contain;
     margin-bottom: 18px;
     display: block;
@@ -3862,6 +3869,15 @@ html.theme-mode-light .journey-lead {
 /* Ensure hero images don't cause layout shift */
 .header-logo {
     display: block;
+}
+
+/* Alternate section surface keeping cosmic glow visible */
+.bg-alternate {
+    background: rgba(8, 12, 28, 0.55);
+    backdrop-filter: blur(8px);
+}
+html.theme-mode-light .bg-alternate {
+    background: rgba(244, 247, 252, 0.85);
 }
 
 /* Contact form status alert spacing */
