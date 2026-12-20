@@ -3,7 +3,13 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "https://skyeaglestudio.com/:path*",
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "skyeaglestudio.com"
+        }
+      ],
       "destination": "https://www.skyeaglestudio.com/:path*",
       "permanent": true
     },
