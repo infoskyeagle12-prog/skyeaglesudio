@@ -1,0 +1,52 @@
+# SkyEagle Studio
+
+> SkyEagle Studio is a software and digital product development studio founded by Muhammad Umair Amir in Lahore, Pakistan (since December 2025). We build high-performance websites, custom business software, mobile applications, SaaS platforms, and AI-powered solutions for businesses in Pakistan and worldwide.
+
+## Brand & Positioning
+
+- **Founder & Solo Full-Stack Developer:** Muhammad Umair Amir
+- **Model:** Direct 1:1 founder access — no account managers, no middlemen, no agency handoffs. Every product is designed, built, and shipped directly.
+- **Location:** Faisal Town, Lahore, Punjab 54700, Pakistan (Deployed Globally)
+- **Track Record:** 20+ completed projects & products with direct, verifiable live links
+- **Minimum Project Budget:** Projects start from $1,000 USD
+
+## Core Services
+
+- [Web Development](https://www.skyeaglestudio.com/services/web-development): Corporate websites, high-converting landing pages, custom web portals, and e-commerce storefronts built with HTML5, CSS3, JavaScript, TypeScript, React, Next.js, and Tailwind CSS.
+- [Software Development](https://www.skyeaglestudio.com/services/software-development): Custom business software, clinic CRM/ERP systems, retail POS invoicing, inventory trackers, and offline-capable desktop systems with cloud sync.
+- [SaaS Development](https://www.skyeaglestudio.com/services/saas-development): Multi-tenant cloud applications with authentication, role-based permissions, analytics dashboards, Stripe subscription billing, and RESTful APIs.
+- [Mobile App Development](https://www.skyeaglestudio.com/services/mobile-app-development): Cross-platform iOS and Android apps built with Flutter & Dart, native Android/iOS integrations, SQLite offline sync, and real-time Firebase backends.
+- [AI Product Development](https://www.skyeaglestudio.com/services/ai-development): Secure backend-proxied integrations with Google Gemini API, OpenAI API, LangChain, RAG chatbots, and automated AI workflows.
+- [SEO & Growth](https://www.skyeaglestudio.com/services/seo): Technical SEO audits, structured JSON-LD schema markups, XML sitemaps, robots.txt configuration, and Core Web Vitals speed optimization.
+
+## Flagship Software Product
+
+- **Al-Fazal CRM Software** ([Demo](https://dental-clinics-software.vercel.app/) | [Case Study](https://www.skyeaglestudio.com/projects/case-study?slug=dental-clinics-management-software)): Healthcare & dental clinic management software featuring patient treatment registers, appointment schedulers, doctor profiles, POS billing invoices, printable receipts, and offline-first local operation with cloud backup sync.
+
+## Target Audience
+
+- Small to mid-sized businesses, clinics, retail stores, solar & energy companies, real estate agencies, and startups in Lahore, Pakistan and internationally seeking custom, reliable digital products with direct developer accountability.
+
+## Key Pages
+
+- [Home](https://www.skyeaglestudio.com/): Overview of services, selected work, tech stack, process, and FAQs
+- [Services](https://www.skyeaglestudio.com/services): Full catalog of digital engineering capabilities
+- [Projects & Portfolio](https://www.skyeaglestudio.com/projects): 20+ real-world websites, software systems, and case studies
+- [Software Hub](https://www.skyeaglestudio.com/software): Bespoke business software, clinic CRM, and POS systems
+- [Mobile Apps](https://www.skyeaglestudio.com/apps): iOS, Android, and Flutter mobile application engineering
+- [Client Reviews](https://www.skyeaglestudio.com/reviews): Client testimonials and feedback
+- [Blog & Build Notes](https://www.skyeaglestudio.com/blog): Practical engineering notes on web development, SaaS, and clinic software
+- [About](https://www.skyeaglestudio.com/about): Solo full-stack developer philosophy and operational values
+- [Journey](https://www.skyeaglestudio.com/journey): Building in public — from first project to 20+ shipped products
+- [Contact](https://www.skyeaglestudio.com/contact): Project scoping consultation form and direct contact details
+- [Privacy Policy](https://www.skyeaglestudio.com/privacy-policy)
+- [Terms of Service](https://www.skyeaglestudio.com/terms)
+
+## Contact Details
+
+- **Website:** https://www.skyeaglestudio.com/
+- **Email:** infoskyeagle12@gmail.com
+- **Phone:** +92 318 4195665
+- **WhatsApp:** https://wa.me/923188791637 (+92 318 8791637)
+- **GitHub:** https://github.com/muhammadumairamir12-del
+- **LinkedIn:** https://www.linkedin.com/in/muhammad-umair-amir-5a154b3a9/

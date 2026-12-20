@@ -1,0 +1,193 @@
+# SkyEagle Studio — Complete Documentation & Site Content
+
+Canonical URL: https://www.skyeaglestudio.com/
+Founder & Solo Full-Stack Developer: Muhammad Umair Amir
+Location: Faisal Town, Lahore, Punjab 54700, Pakistan (Deployed Globally)
+Email: infoskyeagle12@gmail.com
+Phone: +92 318 4195665
+WhatsApp: +92 318 8791637 (https://wa.me/923188791637)
+
+================================================================================
+1. HOME (https://www.skyeaglestudio.com/)
+================================================================================
+
+We Build Digital Products That Grow Businesses.
+Websites, Software, Mobile Apps, SaaS & AI Solutions — Built for Real Businesses.
+
+Trust & Credibility:
+- 20+ Completed Projects & Products
+- 100% Source Code Ownership
+- 1:1 Direct Founder Access
+- Premium Quality, Business-Focused Development: Tailored, high-tech development cycles ensuring maximum quality, security, and user experience at competitive rates (projects start from $1,000 USD).
+
+More Than Websites — We Build Software:
+From offline desktop applications to cloud-based platforms, mobile apps, and SaaS products, SkyEagle Studio builds software around real business workflows.
+
+Flagship Product: Al-Fazal CRM Software
+- Category: Healthcare Software / Clinic CRM / Desktop
+- Features: Online/Offline Sync, POS Billing Invoices, Patient Record Logs, Appointment Schedulers, Treatment Logs, Doctor Profiles
+- Live Demo: https://dental-clinics-software.vercel.app/
+- Specs / Case Study: https://www.skyeaglestudio.com/projects/case-study?slug=dental-clinics-management-software
+
+AI-Powered Digital Products:
+- AI SaaS & Apps: Web-based systems processing natural language tasks natively.
+- AI Assistants & Chatbots: Customer help assistants trained on corporate files.
+- AI Workflows & API: Integrating Google Gemini API, OpenAI, and custom model calls.
+
+Why SkyEagle Studio:
+- Real Projects: Actual websites and software products built for active corporate clients.
+- Business-Focused Development: Built around real business requirements, POS logs, databases, and client leads.
+- Full-Stack Capability: Visual interface design, server APIs, offline databases, and cloud hosting automations.
+- Multiple Platforms: Web, Android, iOS, hybrid Desktop, and cloud SaaS platforms.
+- Modern Technology: React, Next.js, TypeScript, Flutter, Tailwind CSS, and Generative AI APIs.
+- Long-Term Support: Build, launch, index, monitor, update, and maintain software systems over time.
+
+Technical Infrastructure Stack:
+- Frontend Stack: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS
+- Backend & API: Node.js, REST APIs, Laravel/PHP, Python middlewares
+- Mobile Apps: Flutter, Dart, Native Android (Java/Kotlin), Native iOS (Swift)
+- Databases: Firebase Firestore, MySQL, PostgreSQL, MongoDB, SQLite / Local IndexDB
+- Cloud & Deploy: Vercel, Firebase Hosting, AWS, serverless architectures
+- Artificial Intelligence: Google Gemini API, OpenAI API, LangChain, Generative AI models, Vector DBs (Pinecone)
+
+Our Development Process:
+1. Discovery: Understand target business needs and map technical requirements.
+2. Planning: Define feature scopes, system architecture, database models, and timelines.
+3. Design: Construct clear responsive mockups, interface routes, and theme guidelines.
+4. Development: Write clean semantic code, set up backend API links, and link databases.
+5. Testing: Audit visual layouts, Core Web Vitals speeds, form checkers, and error logs.
+6. Launch: Deploy live files to cloud platforms and initiate long-term monitoring.
+
+Guarantee & Support:
+- 1:1 Direct Founder Access
+- 24/7 WhatsApp & Email Support
+- Lifetime Maintenance Options
+
+================================================================================
+2. SERVICES (https://www.skyeaglestudio.com/services)
+================================================================================
+
+Web Development (https://www.skyeaglestudio.com/services/web-development):
+- High-Performance Websites & Web Architectures
+- Corporate Portals & Brand Pages, Custom E-Commerce Storefronts, Landing Pages & Lead Capture
+- Technologies: HTML5 / CSS3, JavaScript (ES6), TypeScript, React, Next.js, Tailwind CSS, Node.js, Vercel hosting
+
+Software Development (https://www.skyeaglestudio.com/services/software-development):
+- Bespoke Business Software & Desktop Solutions
+- Clinical Patient Registers & CRM, Retail POS Invoicing & Inventory, Offline Database Desktop Tools
+- Hybrid offline-capable databases that store records locally and synchronize automatically when web connection returns.
+- Technologies: C# / .NET, Next.js / Node.js, MySQL, PostgreSQL, SQLite / Local IndexDB, Firebase DB, REST APIs
+
+SaaS Development (https://www.skyeaglestudio.com/services/saas-development):
+- Multi-Tenant SaaS Platforms & Cloud Products
+- Multi-tenant database isolation, Secure Client Portals & Dashboards, Subscription Billing & API Integrations
+- Technologies: React / Next.js, TypeScript, Node.js / Express, PostgreSQL / MySQL, Firebase DB, Stripe SDK / Webhooks, AWS / Vercel cloud
+
+Mobile App Development (https://www.skyeaglestudio.com/services/mobile-app-development):
+- iOS, Android & Flutter Mobile App Development
+- Cross-Platform Mobile Apps (single Dart/Flutter codebase compiling to native arm64), Real-Time Firebase Integrations, Native API Hooks & Offline Sync (camera, GPS, SQLite, biometrics)
+- Technologies: Flutter, Dart, Native Android (Java/Kotlin), Native iOS (Swift), Firebase SDK, REST / JSON APIs, SQLite
+
+AI Product Development (https://www.skyeaglestudio.com/services/ai-development):
+- Generative AI Integrations & Smart Applications
+- AI SaaS & Web Applications, AI Assistants & Chatbots (RAG grounded in corporate files), AI Workflow Automation
+- Secure backend proxy controllers to protect API keys and enforce output guardrails.
+- Technologies: Google Gemini API, OpenAI API, LangChain, Node.js middlewares, TypeScript, Python scripts, Vector DBs (Pinecone)
+
+SEO & Growth (https://www.skyeaglestudio.com/services/seo):
+- Technical SEO Tuning & Crawl Indexation
+- Structured JSON-LD Schema Markups (Organization, Person, Service, Project, FAQPage), Speed & Core Web Vitals Optimization (LCP, INP, CLS), Indexation & Sitemap Audits
+- Note: Websites are engineered to conform to Google Search guidelines without false ranking guarantees.
+
+================================================================================
+3. SOFTWARE HUB (https://www.skyeaglestudio.com/software)
+================================================================================
+
+Bespoke Business Software & POS Databases configured for online or offline deployment:
+- Healthcare & Clinic ERP: Patient logs, doctor schedules, diagnostic files, and medical prescription records.
+- Custom Billing & POS: Barcode integrations, checkout logs, inventories, receipt printing, and sales accounting.
+- Inventory Systems: Real-time stock checkers, reorder notifications, purchase lists, and supplier logs.
+- Booking Databases: Time-slot schedulers, customer detail logs, automatic slot locks, and team sheets.
+- Offline Desktop Software: Local native databases engineered to operate without active internet connections.
+- SaaS Management Panels: Authentication, dashboards, user role structures, and secure cloud metrics.
+
+================================================================================
+4. MOBILE APPS (https://www.skyeaglestudio.com/apps)
+================================================================================
+
+iOS & Android Mobile Applications built with Google's Flutter framework:
+- Flutter Development: Cross-platform compilation to native arm64 machine instructions.
+- Apple iOS Native: Clean layouts conforming to Apple Human Interface Guidelines.
+- Google Android Native: Material Design components optimized for memory efficiency.
+- Firebase Real-time Sync: Authentication, real-time messaging, database sync, push alerts, and offline caches.
+
+================================================================================
+5. PROJECTS & PORTFOLIO (https://www.skyeaglestudio.com/projects)
+================================================================================
+
+20+ real-world websites, custom software systems, and digital products across Websites, Software, SaaS, Mobile Apps, AI, E-Commerce, Healthcare, Real Estate, and Business:
+- Al-Noor Solar Energy (https://www.skyeaglestudio.com/projects/case-study?slug=al-noor-solar-energy)
+- ZM Solar Electric (https://www.skyeaglestudio.com/projects/case-study?slug=zm-solar-electric)
+- Bin Zareen (https://www.skyeaglestudio.com/projects/case-study?slug=bin-zareen)
+- Al-Fazal Hospital (https://www.skyeaglestudio.com/projects/case-study?slug=al-fazal-hospital)
+- Doorskill (https://www.skyeaglestudio.com/projects/case-study?slug=doorskill)
+- Best Hair Lahore (https://www.skyeaglestudio.com/projects/case-study?slug=best-hair-lahore)
+- Zepiva (https://www.skyeaglestudio.com/projects/case-study?slug=zepiva)
+- Dental Clinics Management Software / Al-Fazal CRM (https://www.skyeaglestudio.com/projects/case-study?slug=dental-clinics-management-software)
+- Zeeshan Dental Clinic (https://www.skyeaglestudio.com/projects/case-study?slug=zeeshan-dental-clinic)
+- Lumora Dental (https://www.skyeaglestudio.com/projects/case-study?slug=lumora-dental)
+- AutoElite Showroom, Cars Web Portal, Bikes Web, Muslim Gym Portal, Tahir Traders Agriculture, Naeem JD Sofa Web, World Teach, Real Estate Web, Salons Aesthetics Web, Karyana Store Portal, Custom Billing POS Software, Premium Graphic Posters.
+
+================================================================================
+6. ABOUT (https://www.skyeaglestudio.com/about)
+================================================================================
+
+Built Personally. Accountable Directly.
+SkyEagle Studio is the practice of Muhammad Umair Amir — a solo full-stack developer in Lahore, Pakistan (since December 2025) who designs, builds, and ships every product himself.
+- Direct Communication: Speak directly with the developer writing the product.
+- No Middlemen: No account managers, no junior handoffs, no layers of approval.
+- Faster Turnaround: Fewer people in the loop means fewer delays.
+- Full Accountability: One name, one inbox, one standard.
+
+================================================================================
+7. CONTACT (https://www.skyeaglestudio.com/contact)
+================================================================================
+
+Book Your Scoping Consultation:
+- Direct Phone Line: +92 318 4195665
+- WhatsApp Support: +92 318 8791637 (https://wa.me/923188791637)
+- Email Inquiry: infoskyeagle12@gmail.com
+- Location & Service: Lahore, Pakistan | Deployed Globally
+- Project Types: Website, Web Application, Software, SaaS, Mobile App, AI Product, E-Commerce, SEO, Other
+- Budget Ranges: Projects start from $1,000 USD ($1,000-$3,000, $3,000-$5,000, $5,000-$10,000, $10,000-$25,000, $25,000+)
+
+================================================================================
+8. FREQUENTLY ASKED QUESTIONS
+================================================================================
+
+Q: What types of projects do you build?
+A: Professional websites, custom web applications, custom management software (ERP, CRM, POS), native mobile applications, SaaS subscription systems, and generative AI solutions built around business workflows.
+
+Q: Can you build custom software?
+A: Yes. Custom management software, inventory trackers, clinic registers, booking platforms, and customized POS databases tailored to business rules.
+
+Q: Do you develop mobile apps?
+A: Yes. iOS and Android applications utilizing Google's Flutter framework for native-speed interactions with a single shared codebase.
+
+Q: Can you build SaaS platforms?
+A: Yes. Multi-user SaaS platforms with secure login authorizations, admin dashboard metrics, Stripe subscription gateways, and RESTful API endpoints.
+
+Q: Can you integrate AI?
+A: Yes. Gemini API, OpenAI, and custom generative AI models to power automated chatbots, audio/visual asset generation, text summaries, and automated email tools.
+
+Q: Do you work with international clients?
+A: Yes. Working remotely from Lahore, Pakistan with clients worldwide, providing direct communication with the developer building the product.
+
+Q: Can you maintain an existing website?
+A: Yes. Long-term maintenance contracts for security audits, updates, new features, and hosting performance monitoring.
+
+Q: Do you provide SEO?
+A: Yes. Technical on-page SEO services including structured JSON-LD schema markups, speed tuning, sitemap indexation, and Core Web Vitals optimization.
+
+Q: How do I start a project?
+A: Fill out the contact inquiry form at https://www.skyeaglestudio.com/contact or email infoskyeagle12@gmail.com to schedule a discovery call and scoping proposal.

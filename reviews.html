@@ -1,0 +1,684 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="google-site-verification" content="heVo5-MxaPvntQwwciXHihH2LsQz2KBCcofxtWIUek8" />
+    <link rel="canonical" href="https://www.skyeaglestudio.com/reviews">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Verified Client Reviews &amp; Testimonials | SkyEagle Studio">
+    <meta property="og:description" content="Read real client reviews and testimonials about SkyEagle Studio software systems, SaaS architectures, mobile app developments, and custom calculators.">
+    <meta property="og:url" content="https://www.skyeaglestudio.com/reviews">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.skyeaglestudio.com/images/logo.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Verified Client Reviews &amp; Testimonials | SkyEagle Studio">
+    <meta name="twitter:description" content="Read real client reviews and testimonials about SkyEagle Studio software systems, SaaS architectures, mobile app developments, and custom calculators.">
+    <meta name="twitter:image" content="https://www.skyeaglestudio.com/images/logo.webp">
+<title>Verified Client Reviews &amp; Testimonials | SkyEagle Studio</title>
+    <meta name="description" content="Read real client reviews and testimonials about SkyEagle Studio software systems, SaaS architectures, mobile app developments, and custom calculators.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="fonts/fonts.css">
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" onload="this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .reviews-section {
+            padding: 140px 20px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .reviews-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .reviews-header h1 {
+            font-family: var(--font-heading);
+            font-size: 2.8rem;
+            color: #fff;
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .reviews-header p {
+            color: #888;
+            font-size: 1.05rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Summary Stats Cards */
+        .summary-stats-box {
+            background: rgba(10, 10, 10, 0.4);
+            border: 1px solid #1c1c1c;
+            border-radius: 12px;
+            padding: 30px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item h3,
+        .stat-item .stat-label {
+            font-size: 0.85rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+
+        .stat-item .value {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .stat-stars {
+            color: #ffd700;
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        /* Controls */
+        .reviews-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .reviews-controls select {
+            background: rgba(10, 10, 10, 0.4);
+            border: 1px solid #1c1c1c;
+            color: #aaa;
+            border-radius: 50px;
+            padding: 0 25px;
+            height: 46px;
+            font-size: 0.85rem;
+            outline: none;
+            cursor: pointer;
+            min-width: 180px;
+        }
+
+        /* Reviews Grid */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .review-card {
+            background: rgba(10, 10, 10, 0.4);
+            border: 1px solid #1a1a1a;
+            border-radius: 10px;
+            padding: 30px;
+            transition: all 0.3s;
+            text-align: left;
+            position: relative;
+        }
+
+        .review-card:hover {
+            border-color: #222;
+            transform: translateY(-2px);
+        }
+
+        .review-card-header {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 1.2rem;
+            border: 1px solid var(--primary);
+        }
+
+        .reviewer-info h3,
+        .reviewer-info h4 {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            color: #fff;
+            margin: 0;
+        }
+
+        .reviewer-info .role-company {
+            font-size: 0.82rem;
+            color: #666;
+            margin-top: 2px;
+        }
+
+        .review-rating-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .card-stars {
+            color: #ffd700;
+            font-size: 0.88rem;
+        }
+
+        .card-project-tag {
+            background: rgba(0, 240, 255, 0.05);
+            border: 1px solid rgba(0, 240, 255, 0.1);
+            color: var(--primary);
+            font-size: 0.68rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .review-card-body p {
+            color: #aaa;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            min-height: 80px;
+        }
+
+        .review-card-footer {
+            border-top: 1px solid #151515;
+            padding-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #555;
+            font-size: 0.78rem;
+        }
+
+        .review-actions-row {
+            display: flex;
+            gap: 12px;
+        }
+
+        .review-action-btn {
+            background: none;
+            border: none;
+            color: #555;
+            cursor: pointer;
+            transition: color 0.3s;
+            font-size: 0.82rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .review-action-btn:hover {
+            color: #fff;
+        }
+
+        .review-action-btn.liked {
+            color: var(--primary);
+        }
+
+        .load-more-container {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        /* Leave a Review Form */
+        .leave-review-box {
+            background: rgba(10, 10, 10, 0.5);
+            border: 1px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 750px;
+            margin: 0 auto 60px;
+            backdrop-filter: blur(10px);
+        }
+
+        .leave-review-box h2 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: #fff;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .leave-review-box p.subtitle {
+            color: #666;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 0.92rem;
+        }
+
+        /* Clickable Stars */
+        .stars-select-wrapper {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+            justify-content: center;
+            font-size: 1.6rem;
+            color: #333;
+        }
+
+        .stars-select-wrapper i {
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .stars-select-wrapper i.active, .stars-select-wrapper i:hover {
+            color: #ffd700;
+        }
+
+        .form-grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-status-alert {
+            border-radius: 8px;
+            padding: 15px;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+            display: none;
+            text-align: center;
+        }
+
+        .form-status-alert.success {
+            background: rgba(40, 167, 69, 0.1);
+            border: 1px solid rgba(40, 167, 69, 0.2);
+            color: #28a745;
+        }
+
+        .form-status-alert.error {
+            background: rgba(220, 53, 69, 0.1);
+            border: 1px solid rgba(220, 53, 69, 0.2);
+            color: #dc3545;
+        }
+
+        /* Final CTAs */
+        .reviews-bottom-cta {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+
+        /* Report Modal overlay */
+        .report-overlay-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 1100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s;
+            backdrop-filter: blur(5px);
+        }
+
+        .report-overlay-modal.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .report-modal-content {
+            background: #0d0d0d;
+            border: 1px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 35px;
+            max-width: 450px;
+            width: 90%;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
+            position: relative;
+        }
+
+        .report-modal-content h3 {
+            font-family: var(--font-heading);
+            color: #fff;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+
+        .report-modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: #555;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .report-modal-close:hover {
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .form-grid-2 {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            .summary-stats-box {
+                flex-direction: column;
+            }
+            .reviews-header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+    <link rel="icon" type="image/webp" href="images/logo.webp">
+    <link rel="shortcut icon" type="image/png" href="images/logo.png">
+    <link rel="apple-touch-icon" href="images/logo.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <script src="theme-switcher.js"></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.skyeaglestudio.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reviews",
+          "item": "https://www.skyeaglestudio.com/reviews"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen Transition -->
+    <div class="loading-screen" id="loaderScreen" aria-hidden="true">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Custom Neon Cursor Follower -->
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div>
+
+    <!-- Cosmic Background Elements -->
+    <div class="bg-container" aria-hidden="true">
+        <div class="grid-overlay"></div>
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <nav>
+        <div class="logo-container">
+            <a href="/" style="text-decoration: none;">
+                <div class="logo"><img src="images/logo.webp" alt="SkyEagle Studio" width="512" height="288" loading="eager">SkyEagle Studio</div>
+            </a>
+            <div class="logo-subtitle">SOFTWARE STUDIO</div>
+        </div>
+                    <div class="hamburger-menu" id="navToggle">
+                <span class="line line-1"></span>
+                <span class="line line-2"></span>
+                <span class="line line-3"></span>
+            </div>
+                                <ul class="nav-links">
+            <li><a href="/"><span class="nav-num">01</span> Home</a></li>
+            <li><a href="/services"><span class="nav-num">02</span> Services</a></li>
+            <li><a href="/projects"><span class="nav-num">03</span> Work</a></li>
+            <li><a href="/software"><span class="nav-num">04</span> Software</a></li>
+            <li><a href="/reviews"><span class="nav-num">05</span> Reviews</a></li>
+            <li><a href="/blog"><span class="nav-num">06</span> Blog</a></li>
+            <li><a href="/about"><span class="nav-num">07</span> About</a></li>
+            <li><a href="/journey"><span class="nav-num">08</span> Journey</a></li>
+            <li><a href="/contact"><span class="nav-num">09</span> Contact</a></li>
+            <li class="nav-mobile-cta"><a href="/contact" class="btn btn-primary"><span>Start a Project &rarr;</span></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="reviews-section">
+            
+            <!-- Page Header -->
+            <div class="reviews-header">
+                <h1>What Our Clients Say</h1>
+                <p>Real feedback from people and businesses we've worked with. Calculated dynamically from approved client submissions.</p>
+            </div>
+
+            <!-- Stats Summary Counters -->
+            <div class="summary-stats-box">
+                <div class="stat-item">
+                    <p class="stat-label">Average Rating</p>
+                    <div class="value" id="avgRatingVal">0.0</div>
+                    <div class="stat-stars" id="avgRatingStars">
+                        <i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <p class="stat-label">Total Reviews</p>
+                    <div class="value" id="totalReviewsVal">0</div>
+                    <p style="color:#555; font-size:0.8rem; margin-top:5px; text-transform:uppercase;">Approved Logs</p>
+                </div>
+            </div>
+
+            <!-- Sorting & Actions controls -->
+            <div class="reviews-controls">
+                <a href="#submitReviewFormSection" class="btn btn-secondary" style="font-size:0.8rem; padding: 10px 20px;">
+                    <span>Write a Review <i class="fas fa-pen-nib" style="margin-left:6px;"></i></span>
+                </a>
+                <select id="reviewSortSelect">
+                    <option value="newest">Sort: Newest First</option>
+                    <option value="highest">Sort: Highest Rated</option>
+                    <option value="lowest">Sort: Lowest Rated</option>
+                </select>
+            </div>
+
+            <!-- Reviews Grid Wrapper -->
+            <h2 class="experience-title" style="text-align:center; margin-bottom:30px;">Approved Client Testimonials</h2>
+            <div class="reviews-grid" id="reviewsWrapper">
+                <div style="text-align: center; grid-column: 1 / -1; padding: 60px 0;">
+                    <i class="fas fa-circle-notch fa-spin" style="font-size: 2.2rem; color: var(--primary);"></i>
+                    <p style="color:#666; margin-top: 12px;">Loading approved reviews...</p>
+                </div>
+            </div>
+
+            <!-- Load More -->
+            <div class="load-more-container" id="loadMoreBtnWrapper" style="display: none;">
+                <button class="btn btn-secondary" id="loadMoreReviewsBtn">
+                    <span>Load More Reviews <i class="fas fa-angles-down" style="margin-left:6px;"></i></span>
+                </button>
+            </div>
+
+            <!-- Leave a Review form box -->
+            <div class="leave-review-box" id="submitReviewFormSection">
+                <h2>Share Your Experience</h2>
+                <p class="subtitle">Thank you for working with SkyEagle Studio. Your feedback helps us build better digital products.</p>
+                
+                <div class="form-status-alert" id="formAlertBox"></div>
+
+                <form id="clientReviewForm">
+                    <!-- Dynamic Star Selection -->
+                    <div class="form-group" style="text-align: center;">
+                        <label style="display: block; margin-bottom: 10px;">Your Star Rating</label>
+                        <div class="stars-select-wrapper" id="starsSelector">
+                            <i class="fas fa-star" data-rating="1"></i>
+                            <i class="fas fa-star" data-rating="2"></i>
+                            <i class="fas fa-star" data-rating="3"></i>
+                            <i class="fas fa-star" data-rating="4"></i>
+                            <i class="fas fa-star" data-rating="5"></i>
+                        </div>
+                        <input type="hidden" id="reviewRatingInput" value="5" required>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="reviewName" placeholder="e.g. Asim Jameel" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" id="reviewEmail" placeholder="e.g. asim@company.com">
+                        </div>
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="form-group">
+                            <label>Company Name (Optional)</label>
+                            <input type="text" id="reviewCompany" placeholder="e.g. Jameel Tech">
+                        </div>
+                        <div class="form-group">
+                            <label>Your Role (Optional)</label>
+                            <input type="text" id="reviewRole" placeholder="e.g. CEO / Operations Lead">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Project Name / Product Built</label>
+                        <input type="text" id="reviewProject" placeholder="e.g. Solar Bill Estimator Web App">
+                        <input type="hidden" id="reviewProjectSlug">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Review Description</label>
+                        <textarea id="reviewText" rows="5" placeholder="Share your experience working with SkyEagle Studio. How was the communication, implementation speed, and codebase delivery?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px;">
+                        <span>Submit Review Logs</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Bottom CTAs -->
+            <div class="reviews-bottom-cta">
+                <a href="/contact" class="btn btn-primary"><span>Start a Project <i class="fas fa-arrow-right" style="margin-left:6px;"></i></span></a>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Report Abuse Modal -->
+    <div class="report-overlay-modal" id="reportReviewModal">
+        <div class="report-modal-content">
+            <button class="report-modal-close" onclick="closeReportModal()"><i class="fas fa-xmark"></i></button>
+            <h3>Report Review</h3>
+            <p style="color:#666; font-size:0.85rem; margin-bottom:20px;">Help us verify the credibility of client feedback logs. Please select the reporting reason below.</p>
+            
+            <form id="submitReportForm">
+                <input type="hidden" id="reportReviewId">
+                <div class="form-group">
+                    <label>Reason</label>
+                    <select id="reportReason" class="admin-filter-select" style="width:100%; margin:0; border-radius:8px;" required>
+                        <option value="spam">Spam / Duplicate Posting</option>
+                        <option value="fake">Fake Testimonial Identity</option>
+                        <option value="offensive">Offensive Content / Profanity</option>
+                        <option value="incorrect">Incorrect Project Mapping</option>
+                        <option value="other">Other / General Report</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Additional Context (Optional)</label>
+                    <textarea id="reportMessage" rows="3" placeholder="Provide extra details for our moderators..." style="width:100%; resize:none; border-radius:8px;"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%; margin-top:15px;">
+                    <span>Submit Report</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <img src="images/logo.webp" alt="SkyEagle Studio" width="512" height="288" loading="eager"><div class="footer-team">SkyEagle Studio</div>
+        <p style="color: #aaa; margin-bottom: 20px; font-size: 1.1rem;">Digital products, software and AI solutions built for real businesses.</p>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 20px;">
+            <a href="/" style="color: #888; text-decoration: none; font-size: 0.9rem;">Home</a>
+            <a href="/services" style="color: #888; text-decoration: none; font-size: 0.9rem;">Services</a>
+            <a href="/projects" style="color: #888; text-decoration: none; font-size: 0.9rem;">Work</a>
+            <a href="/software" style="color: #888; text-decoration: none; font-size: 0.9rem;">Software</a>
+            <a href="/about" style="color: #888; text-decoration: none; font-size: 0.9rem;">About</a>
+            <a href="/journey" style="color: #888; text-decoration: none; font-size: 0.9rem;">Journey</a>
+            <a href="/contact" style="color: #888; text-decoration: none; font-size: 0.9rem;">Contact</a>
+            <a href="/privacy-policy" style="color: #888; text-decoration: none; font-size: 0.9rem;">Privacy</a>
+            <a href="/terms" style="color: #888; text-decoration: none; font-size: 0.9rem;">Terms</a>
+        </div>
+        <div class="social-links">
+            <a href="https://github.com/muhammadumairamir12-del" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/muhammad-umair-amir-5a154b3a9/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://web.facebook.com/skyeaglestudio" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/codingwithumair/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/MUmair_xyz" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://youtube.com/@codingwithumair5?si=SRCwGQ17y4uDuSn9" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@startups_apps?_r=1&_t=ZS-998xyOL1yQG" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p style="color:#9aa6b2; font-size:0.9rem; margin-top:20px;">© 2026 SkyEagle Studio. All rights reserved. | Deployed Globally</p>
+    </footer>
+
+    <!-- Site scripts + Realtime Database forms/reviews -->
+    <script src="script.js"></script>
+    <script type="module" src="firebase-public.js"></script>
+
+    <!-- Reviews UI helpers (stars + prefill). Load/submit handled by firebase-public.js -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const prefillProject = params.get('project');
+            const prefillSlug = params.get('slug');
+            if (prefillProject) {
+                const projectInput = document.getElementById('reviewProject');
+                if (projectInput) projectInput.value = prefillProject;
+            }
+            if (prefillSlug) {
+                const slugInput = document.getElementById('reviewProjectSlug');
+                if (slugInput) slugInput.value = prefillSlug;
+            }
+            if (prefillProject || prefillSlug) {
+                const box = document.getElementById('submitReviewFormSection');
+                if (box) setTimeout(() => box.scrollIntoView({ behavior: 'smooth', block: 'start' }), 400);
+            }
+
+            const stars = document.querySelectorAll('#starsSelector i');
+            const ratingInput = document.getElementById('reviewRatingInput');
+            stars.forEach(star => {
+                star.classList.add('active');
+                star.addEventListener('click', () => {
+                    const rating = parseInt(star.getAttribute('data-rating'), 10);
+                    ratingInput.value = rating;
+                    stars.forEach(s => {
+                        const r = parseInt(s.getAttribute('data-rating'), 10);
+                        if (r <= rating) s.classList.add('active');
+                        else s.classList.remove('active');
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

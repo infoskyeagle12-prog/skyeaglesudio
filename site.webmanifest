@@ -1,0 +1,25 @@
+{
+  "name": "SkyEagle Studio",
+  "short_name": "SkyEagle",
+  "description": "SkyEagle Studio builds high-performance websites, custom software, mobile apps, SaaS platforms, and AI-powered solutions for businesses in Lahore, Pakistan and worldwide.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00f0ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192 512x512 1254x1254",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo.webp",
+      "sizes": "192x192 512x512 1254x1254",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
